@@ -1,1 +1,1 @@
-Welcome to the aichallenge-2024 wiki!
+AIチャレンジを進める上で「やってみたこと」を日々共有する日記WiKiです！
